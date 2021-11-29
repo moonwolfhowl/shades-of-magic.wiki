@@ -1,1 +1,1 @@
-![Kell](https://static.wikia.nocookie.net/shadesofmagic/images/0/02/Kell_for_Infobox.png/revision/latest/scale-to-width-down/699?cb=20170311101057)
+meep
